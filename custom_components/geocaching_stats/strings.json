@@ -1,0 +1,12 @@
+{
+  "config": {
+    "step": {
+      "pick_implementation": { "title": "Authentifizierungsmethode wählen" }
+    },
+    "abort": {
+      "already_configured": "Das Konto ist bereits eingerichtet.",
+      "oauth_error": "Fehler bei der Anmeldung."
+    },
+    "create_entry": { "default": "Erfolgreich verbunden." }
+  }
+}

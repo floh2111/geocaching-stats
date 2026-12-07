@@ -1,0 +1,12 @@
+{
+  "domain": "geocaching_stats",
+  "name": "Geocaching Stats",
+  "codeowners": ["@floh2111"],
+  "config_flow": true,
+  "dependencies": ["application_credentials"],
+  "documentation": "https://github.com/floh2111/geocaching-stats",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/floh2111/geocaching-stats/issues",
+  "requirements": [],
+  "version": "0.0.1"
+}
